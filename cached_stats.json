@@ -1,15 +1,15 @@
 {
     "get_github_stats": {
-        "starCount": 8238
+        "starCount": 8251
     },
     "get_github_sponsor_stats": {
         "sponsorCount": 30
     },
     "get_linkedin_stats": {
-        "learnerCount": 4787
+        "learnerCount": 4788
     },
     "get_youtube_stats": {
-        "viewCount": "208008",
+        "viewCount": "208013",
         "subscriberCount": "2130"
     },
     "get_rss": {
