@@ -9,7 +9,7 @@
         "learnerCount": 4796
     },
     "get_youtube_stats": {
-        "viewCount": "208062",
+        "viewCount": "208063",
         "subscriberCount": "2130"
     },
     "get_rss": {
@@ -26,6 +26,12 @@
                     "link": "https://theresponsetimes.com/yikyak-is-exposing-user-locations/",
                     "published": "2022-05-09T16:00:00+00:00",
                     "humanReadableSiteName": "The Response Times"
+                },
+                {
+                    "title": "ctx.Err() Was Waiting on a Global Lock",
+                    "link": "https://dteather.com/blogs/canceled-context-lock/",
+                    "published": "2026-12-29T17:00:00+00:00",
+                    "humanReadableSiteName": "David Teather's Blog"
                 },
                 {
                     "title": "False Sharing, Visualized",

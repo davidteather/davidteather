@@ -21,11 +21,11 @@ I’m a software engineer who builds projects that scale, pokes at systems until
 
 ### Recent Blog Posts
 
+- [ctx.Err() Was Waiting on a Global Lock](https://dteather.com/blogs/canceled-context-lock/) - Dec 29, &#39;26
+
 - [False Sharing, Visualized](https://dteather.com/blogs/false-sharing/) - Oct 17, &#39;26
 
 - [The Transactional Outbox Pattern, Visualized](https://dteather.com/blogs/the-outbox-pattern/) - May 23, &#39;26
-
-- [Solving &#34;I Dropped a Neural Net&#34;](https://dteather.com/blogs/js-dropped-my-nn/) - Apr 24, &#39;26
 
 </td>
 
